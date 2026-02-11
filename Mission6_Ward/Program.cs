@@ -7,9 +7,10 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
+// connecting sqlite/database
 builder.Services.AddDbContext<MovieFormContext>(options =>
 {
-    options.UseSqlite(builder.Configuration["ConnectionStrings:MovieConnection"]);
+    options.UseSqlite(builder.Configuration["ConnectionStrings:MovieConnection"]); //connecting our Connection string
 });
 
 

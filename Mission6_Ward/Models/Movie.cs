@@ -2,6 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace Mission6_Ward.Models;
 
+// model page with all columns set up for the database
 public class Movie
 {
     [Key]

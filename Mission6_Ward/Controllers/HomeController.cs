@@ -4,9 +4,9 @@ namespace Mission6_Ward.Controllers;
 
 public class HomeController : Controller
 {
-    private MovieFormContext _context;
+    private MovieFormContext _context; //set variable
     
-    public HomeController(MovieFormContext temp)
+    public HomeController(MovieFormContext temp) 
     {
         _context = temp;
     }
@@ -19,6 +19,8 @@ public class HomeController : Controller
     {
         return View();
     }
+    
+    // get and post methods for the movie form 
     [HttpGet]
     public IActionResult MovieForm()
     {
