@@ -34,12 +34,20 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9BYm91dEpvZWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
+[/Users/karlieward/RiderProjects/Mission6_Ward/Mission6_Ward/Views/Home/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9EZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
 [/Users/karlieward/RiderProjects/Mission6_Ward/Mission6_Ward/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Users/karlieward/RiderProjects/Mission6_Ward/Mission6_Ward/Views/Home/MovieForm.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Nb3ZpZUZvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/karlieward/RiderProjects/Mission6_Ward/Mission6_Ward/Views/Home/MovieList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Nb3ZpZUxpc3QuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Users/karlieward/RiderProjects/Mission6_Ward/Mission6_Ward/Views/_ViewImports.cshtml]

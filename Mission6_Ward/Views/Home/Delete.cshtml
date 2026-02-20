@@ -1,0 +1,11 @@
+@*Delete user view for confirmation*@
+
+@model Movie
+
+<h2>Confirm Deletion</h2>
+<h3>@Model. @Model.Title</h3>
+<form method="post">
+    <input type="hidden" asp-for="MovieId"/>
+    <button type="submit">Delete</button>
+    <a class="btn btn-info" asp-controller="Home" asp-action="MovieList">Cancel</a>
+</form>

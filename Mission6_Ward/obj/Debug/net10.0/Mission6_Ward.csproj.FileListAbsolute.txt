@@ -212,3 +212,4 @@
 /Users/karlieward/RiderProjects/Mission6_Ward/Mission6_Ward/bin/Debug/net10.0/runtimes/win-x64/native/e_sqlite3.dll
 /Users/karlieward/RiderProjects/Mission6_Ward/Mission6_Ward/bin/Debug/net10.0/runtimes/win-x86/native/e_sqlite3.dll
 /Users/karlieward/RiderProjects/Mission6_Ward/Mission6_Ward/obj/Debug/net10.0/Mission6.8C32E6D5.Up2Date
+/Users/karlieward/RiderProjects/Mission6_Ward/Mission6_Ward/obj/Debug/net10.0/Mission6_Ward.sourcelink.json
