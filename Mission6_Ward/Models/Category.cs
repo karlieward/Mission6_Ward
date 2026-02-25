@@ -1,6 +1,8 @@
 using System.ComponentModel.DataAnnotations;
 
 namespace Mission6_Ward.Models
+
+// Category table with ID and Name
 {
     public class Category
     {

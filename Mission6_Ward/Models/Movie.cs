@@ -3,6 +3,7 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace Mission6_Ward.Models
 {
+    // Movie database
     public class Movie
     {
         [Key]
@@ -35,7 +36,7 @@ namespace Mission6_Ward.Models
         // Foreign key + navigation
         public int? CategoryId { get; set; }   // allow NULL from DB
         public Category? Category { get; set; }
-        // navigation property
+        
     }
 
 }
